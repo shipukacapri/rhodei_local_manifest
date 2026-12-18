@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Evolution X local manifest - Moto G62 5G (rhodei) - maintainer: Dileep (D-Dileeppal)
+  Save as: .repo/local_manifests/rhodei.xml
+  Then:    repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags
+
+  Fork each repo into D-Dileeppal first. Lines marked CHECK are guessed names:
+  change name="..." and revision="..." to match your real forks.
+-->
+<manifest>
+
+  <remote name="dileep" fetch="https://github.com/D-Dileeppal" />
+
+  <!-- Device, kernel, vendor -->
+  <project path="device/motorola/rhodei"        name="android_device_motorola_rhodei"            remote="dileep" revision="evolution-dileep" /> <!-- CHECK -->
+  <project path="device/motorola/sm6375-common" name="android_device_motorola_sm6375-common"     remote="dileep" revision="evolution-dileep" /> <!-- CHECK -->
+  <project path="kernel/motorola/sm6375"        name="android_kernel_motorola_sm6375"            remote="dileep" revision="evolution-dileep" /> <!-- CHECK -->
+  <project path="vendor/motorola/rhodei"        name="proprietary_vendor_motorola_rhodei"        remote="dileep" revision="evolution-dileep" /> <!-- CHECK -->
+  <project path="vendor/motorola/sm6375-common" name="proprietary_vendor_motorola_sm6375-common" remote="dileep" revision="evolution-dileep" /> <!-- CHECK -->
+  <project path="hardware/motorola"             name="android_hardware_motorola"                 remote="dileep" revision="evolution-dileep" /> <!-- CHECK -->
+
+  <!-- Dolby Atmos -->
+  <project path="vendor/dolby"                  name="vendor_dolby"                              remote="dileep" revision="evolution-dileep" /> <!-- CHECK -->
+
+  <!-- KProfiles app (kernel must also have the kprofiles driver) -->
+  <project path="packages/apps/KProfiles"       name="android_packages_apps_KProfiles"           remote="dileep" revision="evolution-dileep" /> <!-- CHECK -->
+
+</manifest>
